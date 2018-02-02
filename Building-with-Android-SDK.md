@@ -23,7 +23,7 @@ SOURCE: https://help.github.com/articles/fork-a-repo/
 
 #### Fork an example repository
 1. On GitHub, navigate to the MrDio/Smartphone-Sensing-Framework repository.
-2. ![In the top-right corner of the page, click Fork.](https://help.github.com/assets/images/help/repository/fork_button.jpg)
+2. In the top-right corner of the page, click Fork.![](https://help.github.com/assets/images/help/repository/fork_button.jpg)
 
 #### Follow the steps you need, e.g. if you want your fork to be up to date ..
 
