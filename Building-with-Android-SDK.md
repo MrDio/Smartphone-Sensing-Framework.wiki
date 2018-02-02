@@ -5,7 +5,7 @@ Linux Distribution / Windows / Mac with:
 * Git
 * Dependencies of the Android Project itself
 
-# Making the Project MMA@SSF2.0_AndroidStudio_2018 run on your device #
+# Run MMA@SSF2.0_AndroidStudio_2018 on your device #
 
 ## SSF 2.0 ##
 Source: https://github.com/MrDio/Smartphone-Sensing-Framework
