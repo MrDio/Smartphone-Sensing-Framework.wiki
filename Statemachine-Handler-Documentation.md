@@ -2,6 +2,5 @@
 * a utility tool called Handler, that delivers a synchronized way of controlling the data processing.
 
 
-to do 
-
+#####To-Do
 UML Diagram for statemachine handler and timertask
