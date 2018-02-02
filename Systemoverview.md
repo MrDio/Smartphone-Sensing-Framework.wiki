@@ -1,4 +1,4 @@
-![](file:///C:/Users/iCoac/Downloads/zenpark.png)
+
 * [[Hardwarefactory Documentation|Hardwarefactory Documentation]]
 * [[Statemachine Documentation|Statemachine Documentation]]
 * [[Statemachine Handler Documentation|Statemachine Handler-Documentation]]
