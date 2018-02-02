@@ -1,7 +1,7 @@
 
-* [[Hardwarefactory Doku|Hardwarefactory Documentation]]
-* [[Statemachine Doku|Statemachine Documentation]]
-* [[Statemachine Handler Doku|Statemachine Handler-Documentation]]
+* [[Hardwarefactory Documentation|Hardwarefactory Documentation]]
+* [[Statemachine Documentation|Statemachine Documentation]]
+* [[Statemachine Handler Documentation|Statemachine Handler-Documentation]]
 
 ### Sonstiges
 
