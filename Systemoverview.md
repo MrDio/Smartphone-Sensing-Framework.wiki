@@ -1,4 +1,5 @@
-# Packages
+[[/images/Kontextdiagramm.png|alt=Kontextdiagramm]]
+### Packages
 * [[Hardwarefactory Documentation|Hardwarefactory Documentation]]
 * [[Statemachine Documentation|Statemachine Documentation]]
 * [[Statemachine Handler Documentation|Statemachine Handler-Documentation]]
