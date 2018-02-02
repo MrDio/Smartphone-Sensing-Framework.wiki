@@ -1,1 +1,2 @@
-Config Documentation
+### Package `config` contains: 
+* Just one class with the application configuration like the sensor-sampling-time, the output-folder for the captured data (same folder at the host-PC and at target-Smartphone), the “Simulation-Mode”-flag etc.
