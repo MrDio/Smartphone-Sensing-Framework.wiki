@@ -1,4 +1,5 @@
-[[/images/Kontextdiagramm.png|alt=Kontextdiagramm]]
+## Package Overview ##
+![Packetdiagramm](https://user-images.githubusercontent.com/22766714/35740995-d734b3d6-0836-11e8-8cf9-ef526f7a2c71.png)
 ### Packages
 * [[Hardwarefactory Documentation|Hardwarefactory Documentation]]
 * [[Statemachine Documentation|Statemachine Documentation]]
