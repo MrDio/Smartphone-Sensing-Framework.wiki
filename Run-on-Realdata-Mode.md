@@ -11,8 +11,8 @@ For collecting data and investigating the context you find yourself in it is nec
 ```
 
 ## Step One: Launch the application on your Android device ##
-![](https://user-images.githubusercontent.com/22766714/35852249-b5591698-0b2a-11e8-8dfc-18bdcda96ef3.png)
-
+| ![](https://user-images.githubusercontent.com/22766714/35852249-b5591698-0b2a-11e8-8dfc-18bdcda96ef3.png) |
+|:---:|
 ## Step Two: Start the Multimodal Mobility Analyser (MMA) by clicking on the Button ## 
 At this point the System is only reading from the sensors. None of the data is store yet
 
