@@ -31,11 +31,14 @@ By clicking the "Rec"-Button, a csv-file is created on the hard disk : `/RapidDi
 |:---:|
 ## Step Five: Add your own event. ## 
 In addition to version 1 of the SSF, you can now manually add an event during your recording that will appear in your collected data. Enter your event descrition and press "event start"
+
 | ![](https://user-images.githubusercontent.com/22766714/35852250-b57054f2-0b2a-11e8-808c-3a11a65c10bf.png) |
 |:---:|
 ## Step Six: Stop the recording. ## 
 If you are done recording simply press again the "Rec"-Button ("Rec..." now). The data stream and audio stream will be closed. Displayed by a toast.
+
 | ![](https://user-images.githubusercontent.com/22766714/35852256-b5e04208-0b2a-11e8-9aa7-512a48d236c2.png) |   
 |:---:|
-## Step Seven: You can check the files via clicking on the folder icon. Also clicking on the `LIGHTNING STROKE / FLASH` you can see the diagram of each sensor ## 
+## Step Seven: You can check the files via clicking on the folder icon. ## 
+Also clicking on the `LIGHTNING STROKE / FLASH` you can see the diagram of each sensor
 tbd
