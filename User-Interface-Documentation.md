@@ -11,3 +11,20 @@
 |:---:|:---:|
 
 As visible on the images above, the UI is kept as simple as possible to provide not only intuitive understandability but also an easily expantable User Interface
+
+
+#### User Interface handling for different Sensors ####
+
+```java
+public boolean onNavigationItemSelected(@NonNull MenuItem item) {
+        // Handle navigation view item clicks here.
+            // CHECK Sensor CASE via Nav-View Id
+            if (idOfNavObj == R.id.nav_acc) {
+                onClickUI();
+            }
+            mDrawerLayout.closeDrawer(GravityCompat.START);
+            return true;
+        }
+
+```
+Thus it is easily possible to distinguish which Sensor is selected at the moment
