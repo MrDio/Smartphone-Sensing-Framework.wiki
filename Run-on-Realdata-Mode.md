@@ -9,3 +9,13 @@ For collecting data and investigating the context you find yourself in it is nec
 	public static boolean isSimulation = false;
 
 ```
+
+#### Step One: Launch the application on your Android device
+
+#### Step : Launch the application on your Android device
+
+#### Step : Launch the application on your Android device
+
+#### Step : Launch the application on your Android device
+
+#### Step : Launch the application on your Android device
