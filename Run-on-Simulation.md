@@ -17,15 +17,15 @@ Rename it as shown in the Java Snippet :
 	public static String csvReaderStimuli = "S01.csv";
 ```
 
-| !![simu rec done](https://user-images.githubusercontent.com/22766714/35854520-d90a4a34-0b30-11e8-9d3e-6118a708cfee.png) |
+| ![simu- upload](https://user-images.githubusercontent.com/22766714/35854521-d92224f6-0b30-11e8-8be0-ff448c9b338b.png) |
 |:---:|
 
 
 
 ## Step One B : Launch the application on your `Android Virtual Device` ##
 
-| ![](https://user-images.githubusercontent.com/22766714/35852249-b5591698-0b2a-11e8-8dfc-18bdcda96ef3.png) |
-|:---:|
+| ![simulation - start device](https://user-images.githubusercontent.com/22766714/35854523-d94f1574-0b30-11e8-8688-c022f41c47b4.png) | ![simulation - start app](https://user-images.githubusercontent.com/22766714/35854522-d93852b2-0b30-11e8-9413-f04b233fdbac.png) |
+|:---:|:---:|
 
 
 ## Step Two: Start the Multimodal Mobility Analyser (MMA) by clicking on the Button ## 
@@ -38,7 +38,7 @@ At this point the System is only reading from the sensors. None of the data is d
 ## Step Three: Start the simulated recording of the data. ## 
 By clicking the "Rec"-Button, a csv-file is opened on the hard disk : `/RapidDisruption/Data/S01.csv`. Also the actual statemachine handler starts and reads in a deterministic amount of time out of the csv-file. All Displayed by a toast if succeeded.
 
-| ![simulation sensor selected](https://user-images.githubusercontent.com/22766714/35852259-b60f4ca6-0b2a-11e8-8847-5118c247c490.png) | 
+| ![simulation -rec started](https://user-images.githubusercontent.com/22766714/35854524-d966a270-0b30-11e8-9bfc-725a91905c68.png) | 
 |:---:|
 
 ## Step Four: Choose any sensor you want to monitor, you can switch between the sensors. ## 
@@ -50,7 +50,7 @@ To do so open the navigation view.
 ## Step Six: Stop the recording. ## 
 If you are finished with the recording before your simulation data is done, simply press again the "Rec"-Button ("Rec..." now). The data stream will be closed. All Displayed by a toast.
 
-| ![](https://user-images.githubusercontent.com/22766714/35852256-b5e04208-0b2a-11e8-9aa7-512a48d236c2.png) |   
+| ![simu rec done](https://user-images.githubusercontent.com/22766714/35854520-d90a4a34-0b30-11e8-9d3e-6118a708cfee.png) |   
 |:---:|
 
 ## Step Seven: You can check the files via clicking on the folder icon. ## 
