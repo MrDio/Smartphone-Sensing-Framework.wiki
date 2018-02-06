@@ -38,7 +38,7 @@ At this point the System is only reading from the sensors. None of the data is d
 ## Step Three: Start the simulated recording of the data. ## 
 By clicking the "Rec"-Button, a csv-file is opened on the hard disk : `/RapidDisruption/Data/S01.csv`. Also the actual statemachine handler starts and reads in a deterministic amount of time out of the csv-file. All Displayed by a toast if succeeded.
 
-| ![](https://user-images.githubusercontent.com/22766714/35852255-b5c8d0be-0b2a-11e8-99b7-27274dd1818a.png) | 
+| ![simulation sensor selected](https://user-images.githubusercontent.com/22766714/35852259-b60f4ca6-0b2a-11e8-8847-5118c247c490.png) | 
 |:---:|
 
 ## Step Four: Choose any sensor you want to monitor, you can switch between the sensors. ## 
