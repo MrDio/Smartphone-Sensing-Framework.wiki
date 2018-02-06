@@ -7,7 +7,7 @@ The application called Noise and Movement Detector (short NDM) serves as an exam
 
 ![ssf_mma_nmd](https://user-images.githubusercontent.com/22766714/35860431-4ba3b0ea-0b44-11e8-837b-64c15db27437.png)
 
-### Here you can browse to through the Android Example
+### Here you can browse to through the Android Example:
 #### Realdata vs. Simulation Mode
 * [[Run on Realdata Mode|Run on Realdata Mode]]
 * [[Run on Simulation|Run on Simulation]]
