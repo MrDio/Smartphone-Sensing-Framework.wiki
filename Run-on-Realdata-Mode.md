@@ -15,12 +15,13 @@ For collecting data and investigating the context you find yourself in it is nec
 
 #### Step Two: Start the Multimodal Mobility Analyser (MMA) by clicking on the Button #### 
 At this point the System is only reading from the sensors. None of the data is store yet
-![](https://user-images.githubusercontent.com/22766714/35852253-b59dc126-0b2a-11e8-817e-969e0f675819.png) ![](https://user-images.githubusercontent.com/22766714/35852254-b5b353ba-0b2a-11e8-9866-bb19e58db898.png)
 
+| ![](https://user-images.githubusercontent.com/22766714/35852253-b59dc126-0b2a-11e8-817e-969e0f675819.png) | ![](https://user-images.githubusercontent.com/22766714/35852254-b5b353ba-0b2a-11e8-9866-bb19e58db898.png) |
+|:---:|:---:|
 #### Step Three: Choose any sensor you want to monitor, you can switch between the sensors. #### 
 To do so open the navigation view.
 
-| [![](https://user-images.githubusercontent.com/22766714/35852258-b5f87012-0b2a-11e8-81c4-b0fcd79e85bb.png)] | [![](https://user-images.githubusercontent.com/22766714/35852251-b586cd0e-0b2a-11e8-9679-4814347777cd.png)] |
+| ![](https://user-images.githubusercontent.com/22766714/35852258-b5f87012-0b2a-11e8-81c4-b0fcd79e85bb.png) | ![](https://user-images.githubusercontent.com/22766714/35852251-b586cd0e-0b2a-11e8-9679-4814347777cd.png) |
 |:---:|:---:|
 
 
