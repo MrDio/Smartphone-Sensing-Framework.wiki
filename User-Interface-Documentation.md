@@ -15,6 +15,7 @@ As visible on the images above, the UI is kept as simple as possible to provide 
 
 #### User Interface handling for different Sensors ####
 
+###### Very simplified pseudo-code
 ```java
 public boolean onNavigationItemSelected(@NonNull MenuItem item) {
         // Handle navigation view item clicks here.
