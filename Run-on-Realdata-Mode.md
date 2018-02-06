@@ -19,9 +19,7 @@ At this point the System is only reading from the sensors. None of the data is s
 
 #### Step Three: Choose any sensor you want to monitor, you can switch between the sensors. #### 
 To do so open the navigation view.
-Solarized dark             |  Solarized Ocean
-:-------------------------:|:-------------------------:
-![](https://user-images.githubusercontent.com/22766714/35852258-b5f87012-0b2a-11e8-81c4-b0fcd79e85bb.png)  |   ![](https://user-images.githubusercontent.com/22766714/35852251-b586cd0e-0b2a-11e8-9679-4814347777cd.png)
+:![](https://user-images.githubusercontent.com/22766714/35852258-b5f87012-0b2a-11e8-81c4-b0fcd79e85bb.png) : |  : ![](https://user-images.githubusercontent.com/22766714/35852251-b586cd0e-0b2a-11e8-9679-4814347777cd.png):
 
 
 #### Step Four: Start the actual recording of the data. #### 
