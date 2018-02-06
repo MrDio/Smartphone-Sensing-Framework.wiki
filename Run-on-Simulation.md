@@ -17,8 +17,8 @@ Rename it as shown in the Java Snippet :
 	public static String csvReaderStimuli = "S01.csv";
 ```
 
-| ![](https://user-images.githubusercontent.com/22766714/35852258-b5f87012-0b2a-11e8-81c4-b0fcd79e85bb.png) | ![](https://user-images.githubusercontent.com/22766714/35852251-b586cd0e-0b2a-11e8-9679-4814347777cd.png) |
-|:---:|:---:|
+| !![simu rec done](https://user-images.githubusercontent.com/22766714/35854520-d90a4a34-0b30-11e8-9d3e-6118a708cfee.png) |
+|:---:|
 
 
 
