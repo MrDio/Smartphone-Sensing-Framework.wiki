@@ -10,6 +10,5 @@ The application called Noise and Movement Detector (short NDM) serves as an exam
 ### Here you can browse to through the Android Example:
 #### Realdata vs. Simulation Mode
 
-TEST
 * [[Run on Realdata Mode|Run on Realdata Mode]]
 * [[Run on Simulation|Run on Simulation]]
