@@ -1,4 +1,4 @@
-## RapidDisruption - A Sensortoolbox with a sample application the detects "Noise and Movement"
+## RapidDisruption - A Sensortoolbox with a sample application the can predict the way of "Movement"
 
 ![Rapid Disruption](https://user-images.githubusercontent.com/22766714/35744474-bf12d134-0840-11e8-9fb3-f29e45d1657a.png)
 
