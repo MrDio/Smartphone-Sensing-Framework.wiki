@@ -1,5 +1,5 @@
 ## SSF1.0
-### XML enough for Permission
+### XML Permission-Handling sufficient
 
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
