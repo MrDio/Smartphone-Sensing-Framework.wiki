@@ -31,16 +31,16 @@
 ```java
         ActivityCompat.requestPermissions(MainActivity.this, new  String[]{Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.RECORD_AUDIO,Manifest.permission.WRITE_EXTERNAL_STORAGE,Manifest.permission.READ_EXTERNAL_STORAGE}, PERMISSIONS_MULTIPLE_REQUEST);
 
- @Override
-    public void onRequestPermissionsResult(int requestCode, String permissions[], int[]grantResults) {
-        switch (requestCode) {
-            case PERMISSIONS_MULTIPLE_REQUEST:
-                //
-                if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+@Override
+   public void onRequestPermissionsResult(int requestCode, String permissions[], int[]grantResults) {
+       switch (requestCode) {
+           case PERMISSIONS_MULTIPLE_REQUEST:
+
+               if (grantResults.length > 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
                     // Do Something
-                } else {
+               } else {
                     // Do Nothing
-                }
+               }
         }
     }
 
