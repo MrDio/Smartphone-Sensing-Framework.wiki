@@ -1,4 +1,4 @@
-##SSF1.0
+## SSF1.0
 ### XML enough for Permission
 
 ```xml
@@ -13,7 +13,7 @@
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
 ```
 
-##SSF2.0
+## SSF2.0
 ### Both in XML and in Java-Code `necessary`otherwise not viable for latest APIs
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
