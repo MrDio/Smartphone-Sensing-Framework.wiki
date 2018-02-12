@@ -12,13 +12,7 @@
             intent.putExtra("path", filename);
             startActivity(intent);
         } if (new File(filename).isFile()) {
-            Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-            intent.addCategory(Intent.CATEGORY_OPENABLE);
-            // Only the system receives the ACTION_OPEN_DOCUMENT, so no need to test.
-            intent.setType("text/csv");
-            startActivityForResult(Intent.createChooser(intent, "Open CSV"), READ_REQUEST_CODE);
-
-
+            // Open new Intent for Type CSV-File
         }else {
             Toast.makeText(this, filename + " is not a directory", Toast.LENGTH_LONG).show();
         }
