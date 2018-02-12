@@ -54,3 +54,7 @@ for i in range(1000):
 curr_W, curr_b, curr_loss = sess.run([W, b, loss], {x: x_train, y: y_train})
 print("W: %s b: %s loss: %s"%(curr_W, curr_b, curr_loss))
 ```
+```cmd
+runfile('C:/Users/myLinearReg.py', wdir='C:/Users/')
+W: [-0.9999969] b: [ 0.99999082] loss: 5.69997e-11
+```
