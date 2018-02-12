@@ -58,3 +58,5 @@ print("W: %s b: %s loss: %s"%(curr_W, curr_b, curr_loss))
 runfile('C:/Users/myLinearReg.py', wdir='C:/Users/')
 W: [-0.9999969] b: [ 0.99999082] loss: 5.69997e-11
 ```
+### d.h. das perfekte Modell müsste so aussehen:
+### `y = -1*x + 1` mit einem Verlust von weniger als 0,00000000... % 
