@@ -1,6 +1,13 @@
+#### Intro Neuronal Networks and Deep Learning
+You never work with neuronal networks or deep learning before? No problem, follow this link and read the introduction article "Understanding neural networks with TensorFlow Playground". After that try to create your first classifier with 
+the tensorflow playground. This is a great example to learn some basics. What are the input layers, what are output layers and even hidden layers, which problem I try to solve, learning rate, activation, test and train data etc. Just start with the gaussian dataset and create a classifier. Try to classify spiral finally - you will get a feeling for dataset complexity and limits very fast.
+Source: [Understanding neural networks with TensorFlow Playground](https://cloud.google.com/blog/big-data/2016/07/understanding-neural-networks-with-tensorflow-playground)
+[TensorFlow Playground](https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.97954&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false)
+
 #### Intro Tensorflow
 About TensorFlow
 TensorFlow™ is an open source software library for numerical computation using data flow graphs. Nodes in the graph represent mathematical operations, while the graph edges represent the multidimensional data arrays (tensors) communicated between them. The flexible architecture allows you to deploy computation to one or more CPUs or GPUs in a desktop, server, or mobile device with a single API. TensorFlow was originally developed by researchers and engineers working on the Google Brain Team within Google's Machine Intelligence research organization for the purposes of conducting machine learning and deep neural networks research, but the system is general enough to be applicable in a wide variety of other domains as well. Source: [tensorflow.org](https://www.tensorflow.org/)
+
 
 #### Intro Keras
 Keras is a high-level neural networks API, written in Python and capable of running on top of TensorFlow, CNTK, or Theano. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result with the least possible delay is key to doing good research.
