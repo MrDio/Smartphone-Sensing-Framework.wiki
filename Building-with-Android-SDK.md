@@ -27,11 +27,18 @@ SOURCE: https://help.github.com/articles/fork-a-repo/
 
 #### Follow the steps you need, e.g. if you want your fork to be up to date ..
 
+3. git clone https://github.com/YOURNAME/Smartphone-Sensing-Framework.git
 
+4. git checkout --track origin/MMA@SSF2.0_AndroidStudio_2018
 
+5. git checkout -b mybranch
 
+#### YOU ARE ACTUALLY DEVELOPING HERE
 
+6. git push --set-upstream origin mybranch
 
+7. "New Pull Request" --> base fork = MrDio/Smartphone-Sensing-Framework ; base = "BRANCH OF GROUP"
+		head fork = YOURNAME/Smartphone-Sensing-Framework ; base = mybranch
 
 ## Building with Gradle ##
 
