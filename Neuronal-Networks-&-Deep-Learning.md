@@ -1,5 +1,14 @@
-#### Intro Neuronal Networks and Deep Learning
-You never work with neuronal networks or deep learning before? No problem, follow this link and read the introduction article "Understanding neural networks with TensorFlow Playground". After that try to create your first classifier with 
+#### Intro Neuronal Networks and Deep Learning Basics
+You never work with neuronal networks or deep learning before? 
+
+Our discussion will base on following chapters by 3Blue1Brown - Please watch the lectures by yourself and note your questions.
+
+[ Chapter 1 | Deep Learning | But what *is* a Neural Network?](https://www.youtube.com/watch?v=aircAruvnKk)
+[ Chapter 2 | Deep Learning | Gradient descent, how neural networks learn?](https://www.youtube.com/watch?v=IHZwWFHWa-w)
+[ Chapter 3 | Deep Learning | What is backpropagation really doing?](https://www.youtube.com/watch?v=Ilg3gGewQ5U)
+
+#### Intro Neuronal Networks and Deep Learning Playground
+First hands-on example? Follow this link and read the introduction article "Understanding neural networks with TensorFlow Playground". After that try to create your first classifier with 
 the tensorflow playground. This is a great example to learn some basics. What are the input layers, what are output layers and even hidden layers, which problem I try to solve, learning rate, activation, test and train data etc. Just start with the gaussian dataset and create a classifier. Try to classify spiral finally - you will get a feeling for dataset complexity and limits very fast.
 Source: [Understanding neural networks with TensorFlow Playground](https://cloud.google.com/blog/big-data/2016/07/understanding-neural-networks-with-tensorflow-playground) 
 Try out 
