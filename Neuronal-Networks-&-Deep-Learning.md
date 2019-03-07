@@ -8,6 +8,8 @@ Our discussion will base on following chapters by 3Blue1Brown - Please watch the
 [ Chapter 2 | Deep Learning | Gradient descent, how neural networks learn?](https://www.youtube.com/watch?v=IHZwWFHWa-w)<br>
 [ Chapter 3 | Deep Learning | What is backpropagation really doing?](https://www.youtube.com/watch?v=Ilg3gGewQ5U)
 
+Intros to AI in general, Deep Learning and TensorFlow can be found [here](https://www.deeplearning.ai/).
+
 #### Intro Neuronal Networks and Deep Learning Playground
 First hands-on example? Follow this link and read the introduction article "Understanding neural networks with TensorFlow Playground". After that try to create your first classifier with 
 the tensorflow playground. This is a great example to learn some basics. What are the input layers, what are output layers and even hidden layers, which problem I try to solve, learning rate, activation, test and train data etc. Just start with the gaussian dataset and create a classifier. Try to classify spiral finally - you will get a feeling for dataset complexity and limits very fast.
