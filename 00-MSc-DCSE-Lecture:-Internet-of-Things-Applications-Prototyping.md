@@ -70,4 +70,70 @@ There are a lot of frameworks and APIs. These could help you with advanced signa
 * Compare your improvements of each iteration step, with the last version of your application-logic. How the detection-quality has changed?
 * Visualise your data to demonstrate the quality of your application and to make your application more tangible.
 
+# 3. The Project
+
+## 3.1 Experimental and Investigative Methods
+
+Your analysis should be reflected by the measured results. All expectations made in advance and the results derived from the analysis should be discussed. Sophisticated discussion is the key point to a successful scientific report. You should visualise your results in tables, charts and figures and discuss these. Evaluate your results and keep in mind your conception and how both correlate. This is crucial to identify possible erroneous measurements. Keep this in mind while designing your application and test environment.
+
+### Reminder:
+Finally the most important activity in context of this workshop is the evolutionary improvement of your state machine, and the robust detection of signals and events using real-world captured data. This real-world data should be captured in different scenarios, which are important to demonstrate the quality of your application.
+## 3.2 Additional Motivation
+The workshop results of all teams should be posted at one of the most-viewed blogs in US and Germany, as candidate-topic for further contact. With this option the workshop of the course Embedded Systems could be regarded as opportunity to present your assignment-work through a worldwide known platform. One team is going to be the winner team, which will be in particular called within an IoT article at Bosch, as well as within an abstract and hackster.io-post of the realised and researched application-idea. This article could be the base for further interests and publicity for the winner-team.
+## 3.3 Project organisation
+
+You can work in teams of 2 - 5 students, when planning and implementing your application.
+
+### The following team rolls should exist in each team:
+
+### Project leader (one team-member)
+* Is responsible for the intern and extern team-communication 
+* (Meetings, Presentations, Discussions)
+* Is responsible for the Project-Promotion at hackster.io
+* Coordinates the activities of the project
+* Creates and traces the work-breakdown structure
+* Is responsible for the documentation structure
+* Decides which idea should be realised
+* Has the responsibility to deliver the assignment, the attachments, the smartphone, the particle board with all components to the lecturer before closing date.
+
+### Developer
+* Sets up the development environment
+* Designs the architecture and implements the application
+* Decides the technology stack to be used
+* Executes and evaluates tests
+* Discusses points of improvements
+* Decides which algorithms, filters, pattern recognizers should be used
+* Delegates parts of the technical review to the team-members
+
+### Data-Analyst
+* Sets up the data- and analysis-environment
+* Analyses the output data and creates the test-data (also called stimuli-data)
+* Specifies and evaluates tests together with the other team-members
+* Trains Neuronal Networks in case of using TensorFlow
+* Discusses points of improvements in the team (quality of the results, algorithms etc.)
+* Visualises the data (charts, diagrams, virtual environments e.g. Google-Earth)
+
+### Documentation-Manager
+* Is responsible for the project documentation and the quality of this
+* Specifies unique documentation and visualisation templates
+* Discusses the data to visualise with the data-analyst
+* Integrates the different parts of the documentation to a clearly structured assignment
+* Is responsible to select the interesting contents for the assignment, and the less interesting for the appendix
+
+## 3.4 Time Schedule for the two Days
+## Day 1:
+1. Come together and introduction to the workshop        Dionysios Satikidis 9.00 am
+2. Find Teams (Assignment of team roles)            All students     09:30 am
+3. Brainstorming: Smartphone Sensing Idea            Each Team     09:45 am
+4. Presentation of your idea (5 min. per Team)        Each Team     11:00 am
+5. Project work                        Each Team     11:40 am – 6:00 pm
+
+## Day 2:
+1. Project work                        Each Team     8.00 am
+2. Presentation of your concept (15 min. per Team)   Each Team     11:00 am
+    Team photo shoot for blog-article (optional)
+3. Project work                        Each Team     12:00 am – 5:00 pm
+
+
+
 
