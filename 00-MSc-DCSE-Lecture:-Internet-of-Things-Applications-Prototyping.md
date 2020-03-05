@@ -1,9 +1,7 @@
-School of Engineering & Design – Electronic & Computer Engineering
+**School of Engineering & Design – Electronic & Computer Engineering**
 
-
-
-M.Sc. Course in
-Distributed Computing Systems Engineering
+**M.Sc. Course in**
+**Distributed Computing Systems Engineering**
 
 Workshop Embedded Systems
 
