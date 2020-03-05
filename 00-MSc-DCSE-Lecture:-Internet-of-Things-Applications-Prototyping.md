@@ -14,4 +14,11 @@ The Internet of Things defines the interconnection of physical devices, vehicles
 
 The sample applications Multimodal Mobility Analyser (short MMA) and Noise and Movement Detector (NMD) should serve as examples for the following aspects of architecture and process model. Based on these examples it should be monitored, how the background of different fields like digital signal processing, user interface design, object-oriented programming, real-time systems, IoT Ecosystems etc. can have an impact to the success and the invention of new applications.
 
+## 2.2 A sample application (based on SSF) called Multimodal Mobility Analyser (MMA)
+
+The MMA is based on the idea, to detect the transportation mode (e.g. walking, biking, train, car, bus, subway etc.) of the smartphone owner by using the acceleration and GPS-Sensors (see C.Ratti et.al.). Future and innovative smartphone-applications should use this functionality to assist users in making smarter individual transportation choices to collectively reduce carbon emissions in cities. Scientific realisations of this idea also focus the usability (e.g. application can work without a specific orientation of the smartphone) and aspects of social media (e.g. users can share low carbon routes in a community) as success factors and enablers for such an invention. [See C.Ratti, K. Kloeckl, CO2GO, MIT SENSEable City Lab, http://senseable.mit.edu/co2go/].
+
+
+
+
 
