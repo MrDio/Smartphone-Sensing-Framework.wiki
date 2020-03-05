@@ -1,3 +1,18 @@
+School of Engineering & Design – Electronic & Computer Engineering
+
+
+
+M.Sc. Course in
+Distributed Computing Systems Engineering
+
+Workshop Embedded Systems
+
+Internet of Things Applications Prototyping
+
+Lecturer:     Dionysios Satikidis, M.Sc.    (dionysios.satikidis@gmail.com)
+
+Date 2020:         2020/03/13 and 2020/03/14
+
 # 1. Aims and Objectives
 
 This is the workshop part of the corresponding lecture “Embedded Systems Engineering”. It covers the design, implementation and emulating aspects of embedded sensor systems. Beside the aim of realising an application on an embedded sensor target and solving your own specified problem definition, this workshop targets to improve skills of scientific analysis and reporting. In context of this workshop, the word “Things” - from the term Internet of Things (short IoT) will be used as a collection of smartphones and other Things, which are connected to the prototyping development board particle photon.
