@@ -1,0 +1,5 @@
+1. Aims and Objectives
+
+This is the workshop part of the corresponding lecture “Embedded Systems Engineering”. It covers the design, implementation and emulating aspects of embedded sensor systems. Beside the aim of realising an application on an embedded sensor target and solving your own specified problem definition, this workshop also targets to improve skills of scientific analysis and reporting. In context of this workshop, the word “Things” - from the term Internet of Things (short IoT) will be used as a collection of smartphones and other Things, which are connected to the prototyping development board particle photon.
+
+The focus is set on the analysis of captured sensor data, and the iterative improvement of your application on the embedded sensor target. Therefore you should work out a selection of aspects that in your point of view are considered to be worth investigating. You should always give reasons for your decisions justifying your choices by discussion, and describing your expectations of corresponding results. Consider if your results are correlating to your conception.
