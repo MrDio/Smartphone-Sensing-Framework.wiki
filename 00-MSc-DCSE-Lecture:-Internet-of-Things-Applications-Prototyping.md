@@ -78,8 +78,10 @@ Your analysis should be reflected by the measured results. All expectations made
 
 ### Reminder:
 Finally the most important activity in context of this workshop is the evolutionary improvement of your state machine, and the robust detection of signals and events using real-world captured data. This real-world data should be captured in different scenarios, which are important to demonstrate the quality of your application.
+
 ## 3.2 Additional Motivation
-The workshop results of all teams should be posted at one of the most-viewed blogs in US and Germany, as candidate-topic for further contact. With this option the workshop of the course Embedded Systems could be regarded as opportunity to present your assignment-work through a worldwide known platform. One team is going to be the winner team, which will be in particular called within an IoT article at Bosch, as well as within an abstract and hackster.io-post of the realised and researched application-idea. This article could be the base for further interests and publicity for the winner-team.
+The workshop results of all teams will be relased as Open Source via LinkedIn, as candidate-topic for further contact. With this option the workshop of the course Embedded Systems could be regarded as opportunity to present your assignment-work through a worldwide known platform. One team is going to be the winner team, which will be in particular called within an IoT article, as well as within an abstract and hackster.io-post of the realised and researched application-idea. This article could be the base for further interests and publicity for the winner-team.
+
 ## 3.3 Project organisation
 
 You can work in teams of 2 - 5 students, when planning and implementing your application.
@@ -133,6 +135,50 @@ You can work in teams of 2 - 5 students, when planning and implementing your app
 2. Presentation of your concept (15 min. per Team)   Each Team     11:00 am
     Team photo shoot for blog-article (optional)
 3. Project work                        Each Team     12:00 am – 5:00 pm
+
+3.5 Deliverables and Outcomes
+It is very important to discuss and analyse your experimental work. If you fail to obtain satisfactory results, sophisticated discussion on these results and the reasons for failure may still be worth credit. Think over extensive implementation work, such as GUI frontends and architectural oversize, as this will not improve heavily the rating of your assignment. However, designing a modular, clear and reusable architecture will help you and your team-members to extend and improve your software until a final satisfactory state.
+
+Each Team will receive:
+-One particle photon board
+-One Electronic Kit Bundle with Breadboard, Cable, Resistor, Capacitor, LED, Potentiometer
+-One Microphone Adafruit MAX4466 Brakout Board
+-One 9DOF Acceleration / Gyro / Mag Sensor Adafruit LSM9DS1
+-One SD-Card Breakout and one Micro-SD card
+-One LiPo Battery 3,7 v 2000 mAh
+-One USB-Cable for the particle photon board
+-One USB LiPo Adafruit Battery Charger Jack
+-The NDM based on IoTPF as code in the Particle Photon IDE
+
+-One smartphone – Huawei P8 with on-board sensors and android
+-One USB-Cable for the smartphone
+-The MMA based on SSF as code in the student support package (also stored on SD-Card).
+-One Plug for power-socket and Boxes
+-One account for Losant.com
+-One account for Particle.io IDE
+-One account for Gmail and Google Drive
+-One account for IFTTT.com
+-One account for Hackster.io
+
+### The deliverables for each Team are:
+## One bound report on paper:
+* The assignment report with approximately 15 to 20 pages (This will be delivered to the TAE until the deadline).
+* The report should contain a one-page abstract
+* The report should contain the login credentials (Login, Password) of IFTTT, Losant, Gmail, Google Drive, Hackster, Particle Photon IDE, Google Drive etc. if these cloud-services are used and changed.
+* The deadline will be presented in the workshop
+
+### Contents on CD and Github:
+* A copy of the assignment report as PDF.
+* The source code of the android software (project folder (android studio)
+* with all dependencies)
+* The executable of the software (APK-package)
+* The application source code of the Particle Photon as .ino file(s) with included libraries description
+* The Jupyter, python and C++ / Java source code of the created Neuronal Network in the project folder
+* The files containing the measurement and/or training data collected.
+
+3. Sensing apps that have been explored in the past workshops
+
+In context of this workshop, it is not allowed to implement and research equal or nearly equal topics as presented in the past workshops.
 
 
 
