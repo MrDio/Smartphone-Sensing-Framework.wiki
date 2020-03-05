@@ -191,7 +191,7 @@ Each Team will receive:
 
 3. Sensing apps that have been explored in the past workshops
 
-In context of this workshop, it is not allowed to implement and research equal or nearly equal topics as presented in the past workshops.
+In context of this workshop, it is not allowed to implement and research equal topics as presented in the past workshops. [Here some of the past projects](https://github.com/MrDio/Smartphone-Sensing-Framework#here-some-of-the-past-projects)
 
 
 
