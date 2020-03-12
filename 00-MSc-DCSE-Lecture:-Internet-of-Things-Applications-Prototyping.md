@@ -7,7 +7,7 @@ Workshop Embedded Systems
 
 Internet of Things Applications Prototyping
 
-Lecturer:     Dionysios Satikidis, M.Sc.    (dionysios.satikidis@gmail.com)
+Lecturer:     Dionysios Satikidis, M.Sc.    (dionysios.satikidis@gmail.com), Dimitrios Lagamtzis (dilaxit21@gmail.com)
 
 Date 2020:         2020/03/13 and 2020/03/14
 
@@ -137,10 +137,10 @@ You can work in teams of 2 - 5 students, when planning and implementing your app
 
 ## 3.4 Time Schedule for the two Days
 ## Day 1:
-1. Come together and introduction to the workshop        Dionysios Satikidis 9.00 am
-2. Find Teams (Assignment of team roles)            All students     09:30 am
+1. Come together and introduction to the workshop    Dionysios and Dimi 9.00 am
+2. Find Teams (Assignment of team roles)             All students     09:30 am
 3. Brainstorming: Smartphone Sensing Idea            Each Team     09:45 am
-4. Presentation of your idea (5 min. per Team)        Each Team     11:00 am
+4. Presentation of your idea (5 min. per Team)       Each Team     11:00 am
 5. Project work                        Each Team     11:40 am – 6:00 pm
 
 ## Day 2:
