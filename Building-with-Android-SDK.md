@@ -35,9 +35,14 @@ SOURCE: https://help.github.com/articles/fork-a-repo/
 
 4. git push --set-upstream origin mybranch
 
-5. "New Pull Request" --> base fork = MrDio/Smartphone-Sensing-Framework ; base = "BRANCH OF GROUP"
-		head fork = YOURNAME/Smartphone-Sensing-Framework ; base = mybranch
+5. **New Pull Request**: 
+   * Open your Forked Repository
+   * `Compare & pull request`
+   * `Create Pull Request`
 
-## Building with Gradle ##
+---
 
-tbd
+### Keep in mind:
+##### The base fork is: **MrDio/Smartphone-Sensing-Framework** ; base **equals** your branch (groupname@SSF2.x...)
+##### The head fork is: **YOURNAME/Smartphone-Sensing-Framework** ; base = mybranch [, does not need to be same as later on base fork but can also be **equals** your branch (groupname@SSF2.x...)]
+
