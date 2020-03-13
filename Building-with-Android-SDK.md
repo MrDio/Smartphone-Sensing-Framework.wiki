@@ -46,3 +46,6 @@ SOURCE: https://help.github.com/articles/fork-a-repo/
 ##### The base fork is: **MrDio/Smartphone-Sensing-Framework** ; base **equals** your branch (groupname@SSF2.x...)
 ##### The head fork is: **YOURNAME/Smartphone-Sensing-Framework** ; base = mybranch [, does not need to be same as later on base fork but can also be **equals** your branch (groupname@SSF2.x...)]
 
+---
+
+In case you seek for an alternative explanation on [how-to-fork-pull-request](https://reflectoring.io/github-fork-and-pull/)
