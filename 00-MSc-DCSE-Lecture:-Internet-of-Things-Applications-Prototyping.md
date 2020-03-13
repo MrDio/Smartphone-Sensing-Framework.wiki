@@ -9,7 +9,7 @@ Internet of Things Applications Prototyping
 
 Lecturer:     Dionysios Satikidis, M.Sc.    (dionysios.satikidis@gmail.com), Dimitrios Lagamtzis (dilaxit21@gmail.com)
 
-Date 2020:         2020/03/13 and 2020/03/14
+Date 2020:         2020/03/13 start 9am and 2020/03/14 start 8am
 
 # 1. Aims and Objectives
 
