@@ -142,7 +142,9 @@ You can work in teams of 2 - 5 students, when planning and implementing your app
 3. Brainstorming: Smartphone Sensing Idea            Each Team     09:45 am
 4. Presentation of your idea (5 min. per Team)       Each Team     11:30 am
 5. Project work                        Each Team     11:40 am – 6:00 pm
+
 5.1 How-to organise and work with Github-Repo        1:30 pm - 2:00 pm
+
 ## Day 2:
 1. Project work                        Each Team     8.00 am
 2. Presentation of your concept (15 min. per Team)   Each Team     11:00 am
