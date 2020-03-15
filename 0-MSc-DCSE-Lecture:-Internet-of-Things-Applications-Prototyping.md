@@ -177,9 +177,9 @@ Each Team will receive:
 
 ### The deliverables for each Team are:
 ## One bound report on paper:
-* The assignment report with approximately 15 to 20 pages (This will be delivered to the TAE until the deadline).
+* The assignment report with approximately 5 to 10 pages (This will be delivered to the TAE until the deadline).
 * The report should contain a one-page abstract
-* The report should contain the login credentials (Login, Password) of IFTTT, Losant, Gmail, Google Drive, Hackster, Particle Photon IDE, Google Drive etc. if these cloud-services are used and changed.
+* The report should contain the teaa-login credentials (Login, Password) of IFTTT, Losant, Gmail, Google Drive, Hackster, Particle Photon IDE, Google Drive etc. if these cloud-services are used and changed.
 * The deadline will be presented in the workshop
 
 ### Contents on CD and Github:
@@ -190,6 +190,7 @@ Each Team will receive:
 * The application source code of the Particle Photon as .ino file(s) with included libraries description
 * The Jupyter, python and C++ / Java source code of the created Neuronal Network in the project folder
 * The files containing the measurement and/or training data collected.
+* PLEASE DONT COMMIT YOUR TEAM-LOGIN CREDENTIALS TO GITHB!
 
 3. Sensing apps that have been explored in the past workshops
 
