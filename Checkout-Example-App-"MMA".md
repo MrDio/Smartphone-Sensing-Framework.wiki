@@ -7,4 +7,4 @@ The application called RapidDisruption serves as an example for an Sensortoolbox
 
 ### Here you can browse to through the Android Example:
 
-* [[Infernce Mode Sample from Simulation|Infernce Mode Sample from Simulation]]
+* [[Infernce Mode   Sample from Simulation|Infernce Mode   Sample from Simulation]]
