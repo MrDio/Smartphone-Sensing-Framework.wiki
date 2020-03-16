@@ -6,6 +6,5 @@ This application provides on the one hand a user friendly overview of the availa
 The application called RapidDisruption serves as an example for an Sensortoolbox implementation. RapidDisruption with its MMA is based on the idea, to detect different states of movement (e.g. in for a use case as fall protection or Parking Floor detection etc.) of the environment the mobile phone is used. The application can switch between four states. Each state submits an event, which is displayed in a TextView on the application. It could also be consumed by a cloud-application, triggering a notification or a user defined process, like it is in an IoTPF.
 
 ### Here you can browse to through the Android Example:
-#### Realdata vs. Simulation Mode
 
-* [[Run on Simulation|Run on Simulation]]
+* [[Infernce Mode Sample from Simulation|Infernce Mode Sample from Simulation]]
