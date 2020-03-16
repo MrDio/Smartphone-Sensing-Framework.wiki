@@ -11,6 +11,6 @@
 ### Sonstiges
 
 * [[Building with Android Studio|Building with Android Studio]]
-* [[Infernce Mode Sample from Simulation|Infernce Mode Sample from Simulation]]
+* [[Infernce Mode   Sample from Simulation|Infernce Mode   Sample from Simulation]]
 
 * [[Checkout Example App "MMA"|Checkout Example App "MMA"]]
