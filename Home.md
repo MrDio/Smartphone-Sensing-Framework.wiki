@@ -1,4 +1,4 @@
-# Welcome to the `Smartphone-Sensing-Framework 2.0` wiki!
+# Welcome to the `Smartphone-Sensing-Framework 2.2` wiki!
 
 ## Here you will find a hands-on How-To-Work with the SSF Guideline ##
 
